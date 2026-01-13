@@ -1,6 +1,6 @@
 # 🚀 Deployment Guide: eDNA Biodiversity Platform
 
-This guide will help you deploy your Streamlit application to **Streamlit Cloud**, which is the easiest and best way to host Streamlit apps for free.
+This guide will help you deploy your Streamlit application to **Streamlit Cloud**, which is the easiest and best way to host Streamlit apps for **100% FREE**.
 
 ## Prerequisites
 
